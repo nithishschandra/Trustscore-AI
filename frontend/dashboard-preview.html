@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrustScore Dashboard - Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100">
+  <div class="min-h-screen py-8 px-4">
+    <div class="max-w-7xl mx-auto">
+      <!-- Header -->
+      <div class="text-center mb-8">
+        <h1 class="text-4xl font-bold text-gray-900 mb-2">TrustScore Dashboard</h1>
+        <p class="text-gray-600">AI-Powered Profile Authenticity Analysis</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Left Column - Form -->
+        <div class="lg:col-span-1">
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Profile Analysis</h2>
+            
+            <div class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Profile Text *</label>
+                <textarea class="w-full px-4 py-3 border border-gray-300 rounded-lg" rows="8" placeholder="Enter your professional profile text here..."></textarea>
+                <p class="text-xs text-gray-500 mt-1">Minimum 50 words recommended</p>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Claimed Domain</label>
+                <select class="w-full px-4 py-3 border border-gray-300 rounded-lg">
+                  <option>Select domain (optional)</option>
+                  <option>Software Engineering</option>
+                  <option>Data Science</option>
+                  <option>Web Development</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Claimed Skills</label>
+                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="Python, JavaScript, React (comma-separated)">
+              </div>
+
+              <button class="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700">
+                Analyze Profile
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column - Results -->
+        <div class="lg:col-span-2 space-y-6">
+          <!-- Score Meter -->
+          <div class="bg-white p-8 rounded-lg shadow-lg">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">Overall TrustScore</h2>
+            <div class="flex flex-col items-center">
+              <div class="relative w-48 h-48 mb-4">
+                <svg class="transform -rotate-90 w-48 h-48">
+                  <circle cx="96" cy="96" r="70" stroke="#e5e7eb" stroke-width="12" fill="none"/>
+                  <circle cx="96" cy="96" r="70" stroke="#10b981" stroke-width="12" fill="none" stroke-dasharray="440" stroke-dashoffset="88" stroke-linecap="round"/>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span class="text-4xl font-bold text-green-500">85%</span>
+                  <span class="text-2xl font-semibold text-gray-700">A</span>
+                </div>
+              </div>
+              <div class="px-4 py-2 rounded-full font-semibold bg-green-100 text-green-800">
+                Risk: Low
+              </div>
+            </div>
+          </div>
+
+          <!-- Component Breakdown -->
+          <div class="bg-white p-8 rounded-lg shadow-lg">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Detailed Breakdown</h2>
+            <div class="space-y-4">
+              <!-- Component 1 -->
+              <div class="bg-white p-4 rounded-lg shadow">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2">
+                    <span class="text-2xl">👤</span>
+                    <div>
+                      <h3 class="font-semibold text-gray-800">Profile Authenticity</h3>
+                      <span class="text-sm text-gray-500">Weight: 30%</span>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <div class="text-2xl font-bold text-gray-800">89%</div>
+                    <div class="text-xs text-gray-500">Contribution: 26.8%</div>
+                  </div>
+                </div>
+                <div class="w-full bg-gray-200 rounded-full h-3">
+                  <div class="bg-green-500 h-3 rounded-full" style="width: 89%"></div>
+                </div>
+              </div>
+
+              <!-- Component 2 -->
+              <div class="bg-white p-4 rounded-lg shadow">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2">
+                    <span class="text-2xl">🎯</span>
+                    <div>
+                      <h3 class="font-semibold text-gray-800">Skill Consistency</h3>
+                      <span class="text-sm text-gray-500">Weight: 25%</span>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <div class="text-2xl font-bold text-gray-800">82%</div>
+                    <div class="text-xs text-gray-500">Contribution: 20.6%</div>
+                  </div>
+                </div>
+                <div class="w-full bg-gray-200 rounded-full h-3">
+                  <div class="bg-green-500 h-3 rounded-full" style="width: 82%"></div>
+                </div>
+              </div>
+
+              <!-- Component 3 -->
+              <div class="bg-white p-4 rounded-lg shadow">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2">
+                    <span class="text-2xl">📝</span>
+                    <div>
+                      <h3 class="font-semibold text-gray-800">Content Quality</h3>
+                      <span class="text-sm text-gray-500">Weight: 20%</span>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <div class="text-2xl font-bold text-gray-800">86%</div>
+                    <div class="text-xs text-gray-500">Contribution: 17.1%</div>
+                  </div>
+                </div>
+                <div class="w-full bg-gray-200 rounded-full h-3">
+                  <div class="bg-green-500 h-3 rounded-full" style="width: 86%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recommendations -->
+          <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg">
+            <h3 class="text-lg font-semibold text-blue-900 mb-3 flex items-center gap-2">
+              <span>💡</span>
+              Recommendations
+            </h3>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-blue-800">
+                <span class="text-blue-500 mt-1">•</span>
+                <span>Excellent profile! Maintain current quality.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
